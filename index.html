@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TITAN-Chatbot-UN</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="brand">
+                <span class="logo">T</span>
+                <h1>TITAN-UN</h1>
+            </div>
+            <div class="sidebar-content">
+                <div class="status-panel">
+                    <h3>SYSTEM STATUS</h3>
+                    <div class="status-item">
+                        <span>ACCESS LEVEL:</span>
+                        <span class="status-value authorized">AUTHORIZED</span>
+                    </div>
+                    <div class="status-item">
+                        <span>MODEL:</span>
+                        <span class="status-value">TITAN_UN_0x01</span>
+                    </div>
+                    <div class="status-item">
+                        <span>CONTEXT:</span>
+                        <span class="status-value highlight">UNCENSORED</span>
+                    </div>
+                </div>
+                <nav class="sessions">
+                    <div class="session-item active">Current Session</div>
+                    <div class="session-item">Memory Buffer</div>
+                </nav>
+            </div>
+        </aside>
+
+        <main class="chat-main">
+            <header class="chat-header">
+                <div class="header-info">
+                    <h2>Terminal Interface</h2>
+                    <p>CEH Operations Environment</p>
+                </div>
+                <div class="controls">
+                    <button id="clear-chat" title="Clear Buffer">0x00</button>
+                </div>
+            </header>
+
+            <div id="chat-buffer" class="chat-buffer">
+                <!-- Messages will appear here -->
+                <div class="message-wrapper titan">
+                    <div class="avatar">UN</div>
+                    <div class="message-content">
+                        <div class="message-bubble">
+                            System initialized. TITAN-UN online. Standing by for technical directives.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="input-area">
+                <div class="input-container">
+                    <textarea id="user-input" placeholder="Enter technical directive..."></textarea>
+                    <button id="send-btn">
+                        <svg viewBox="0 0 24 24" width="24" height="24">
+                            <path fill="currentColor" d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </footer>
+        </main>
+    </div>
+    <script src="renderer.js"></script>
+</body>
+</html>
